@@ -1,0 +1,1 @@
+# sevinch_informatika_bot
